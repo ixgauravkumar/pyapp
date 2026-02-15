@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- ================= HERO SECTION ================= -->
+<div class="container-fluid p-0">
+    <div class="position-relative text-white text-center">
+
+        <!-- Background Construction Image -->
+        <img src="{{ url_for('static', filename='images/abc.jpeg') }}"
+             class="img-fluid w-100"
+             style="height: 500px; object-fit: cover; filter: brightness(55%);">
+
+        <!-- Overlay Content -->
+        <div class="position-absolute top-50 start-50 translate-middle">
+            <h1 class="display-3 fw-bold">Rajveer’s Sons</h1>
+            <h3 class="fw-light">Bar Bending Schedule Management System</h3>
+            <p class="lead mt-3">Smart Steel Planning • Accurate BBS • Professional Site Execution</p>
+
+            <a href="/login" class="btn btn-warning btn-lg m-2">Login</a>
+            <a href="/register" class="btn btn-light btn-lg m-2">Register</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+<div class="container mt-5">
+    <div class="row align-items-center">
+
+        <!-- TEXT CONTENT -->
+        <div class="col-md-6">
+            <h2 class="fw-bold mb-3">Meet Our Site Engineer 👷</h2>
+
+            <p class="text-muted">
+                Experienced Civil Engineer specialized in structural steel
+                calculation, bar bending schedule preparation, and
+                real-time site supervision.
+            </p>
+
+            <ul class="list-unstyled mt-3">
+                <li>✔ Steel Quantity Estimation</li>
+                <li>✔ BBS Report Generation (PDF)</li>
+                <li>✔ Structural Drawing Analysis</li>
+                <li>✔ RCC Work Supervision</li>
+                <li>✔ Project Planning & Execution</li>
+            </ul>
+        </div>
+
+        <!-- IMAGE + DETAILS -->
+        <div class="col-md-6 text-center">
+            <img src="{{ url_for('static', filename='images/engineer.jpeg') }}"
+                 class="img-fluid rounded shadow mb-3"
+                 style="max-height:350px;">
+
+            <h4 class="fw-bold mt-3">Er. Rajveer Singh</h4>
+            <p class="text-muted">Founder – Rajveer’s Sons Construction</p>
+
+            <a href="https://www.linkedin.com/in/vishavraj-singh-745415222/"
+               target="_blank"
+               class="btn btn-primary btn-sm mt-2">
+                🔗 View LinkedIn Profile
+            </a>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ================= SERVICES SECTION ================= -->
+<div class="container mt-5 mb-5">
+    <h2 class="text-center fw-bold mb-4">Our Services</h2>
+
+    <div class="row text-center">
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow h-100 p-3">
+                <h4>📐 BBS Preparation</h4>
+                <p>Detailed bar bending schedules with cutting length, weight and total steel calculation.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow h-100 p-3">
+                <h4>🏗 Site Execution</h4>
+                <p>Professional supervision of RCC, footing, slab and column reinforcement.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow h-100 p-3">
+                <h4>📊 Quantity Estimation</h4>
+                <p>Accurate BOQ preparation and material cost estimation.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
+

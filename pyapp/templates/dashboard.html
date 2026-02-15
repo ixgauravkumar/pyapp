@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container mt-4">
+
+    <!-- PAGE HEADER -->
+    <div class="mb-4">
+        <h2 class="fw-bold">Engineer Dashboard 👷</h2>
+        <p class="text-muted">
+            Logged in as <strong>{{ session['user'] }}</strong>
+        </p>
+    </div>
+
+    <!-- STAT CARDS -->
+    <div class="row text-center mb-4">
+
+        <div class="col-md-3 mb-3">
+            <div class="card shadow-sm p-3">
+                <h4 class="fw-bold text-warning">12</h4>
+                <p>Total Projects</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card shadow-sm p-3">
+                <h4 class="fw-bold text-success">5</h4>
+                <p>Active Sites</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card shadow-sm p-3">
+                <h4 class="fw-bold text-danger">3</h4>
+                <p>Pending BBS</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card shadow-sm p-3">
+                <h4 class="fw-bold text-primary">25 Tons</h4>
+                <p>Steel This Month</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <!-- PROJECT OVERVIEW -->
+        <div class="col-md-8">
+            <div class="card shadow p-4">
+
+                <h5 class="fw-bold mb-3">📊 Project Progress</h5>
+
+                <p>Residential Tower – 80%</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-warning" style="width: 80%"></div>
+                </div>
+
+                <p>Commercial Complex – 60%</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-success" style="width: 60%"></div>
+                </div>
+
+                <p>Bridge Structure – 45%</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-danger" style="width: 45%"></div>
+                </div>
+
+                <a href="/users" class="btn btn-warning mt-3">
+                    Manage Engineers
+                </a>
+
+            </div>
+        </div>
+
+        <!-- ENGINEER PROFILE -->
+        <div class="col-md-4">
+            <div class="card shadow text-center p-4">
+
+                <img src="{{ url_for('static', filename='images/engineer.jpeg') }}"
+                     class="rounded-circle mx-auto"
+                     style="width:160px; height:160px; object-fit:cover; border:4px solid #ffc107;">
+
+                <h5 class="mt-3 fw-bold">Er. Rajveer Singh</h5>
+                <p class="text-muted">Founder – Rajveer’s Sons</p>
+
+                <p style="font-size:14px;">
+                    Specialist in BBS preparation, steel quantity estimation,
+                    structural drawing analysis and RCC supervision.
+                </p>
+
+                <a href="https://www.linkedin.com/in/vishavraj-singh-745415222/"
+                   target="_blank"
+                   class="btn btn-primary btn-sm mt-2">
+                   🔗 LinkedIn Profile
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
+

@@ -1,0 +1,171 @@
+/* ===============================
+   GLOBAL STYLING
+================================= */
+
+body {
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+                url("/static/images/abc.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+}
+
+/* ===============================
+   NAVBAR
+================================= */
+
+.navbar {
+    background-color: #1e2a38 !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 22px;
+    color: #ffc107 !important;
+    letter-spacing: 1px;
+}
+
+.navbar a {
+    margin-left: 20px;
+    color: #ffffff !important;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #ffc107 !important;
+}
+
+/* ===============================
+   HERO SECTION
+================================= */
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 80px;
+    border-radius: 15px;
+    backdrop-filter: blur(6px);
+}
+
+/* ===============================
+   DASHBOARD CARDS
+================================= */
+
+.card {
+    border-radius: 15px;
+    transition: 0.4s ease-in-out;
+    border: none;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    color: #fff;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* Counter Numbers */
+.counter {
+    font-size: 42px;
+    font-weight: bold;
+    color: #ffc107;
+}
+
+/* ===============================
+   BUTTONS
+================================= */
+
+.btn-warning {
+    background-color: #ffc107;
+    border: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+    transform: translateY(-3px);
+}
+
+.btn-primary {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-success {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* ===============================
+   ENGINEER PROFILE
+================================= */
+.btn-primary {
+    background-color: #0077b5;   /* LinkedIn blue */
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #005582;
+}
+
+.engineer-profile {
+    text-align: center;
+}
+
+.engineer-profile img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffc107;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    margin-bottom: 15px;
+}
+
+/* ===============================
+   GALLERY SLIDER
+================================= */
+
+.gallery img {
+    border-radius: 15px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   FOOTER
+================================= */
+
+footer {
+    margin-top: 60px;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+    text-align: center;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* ===============================
+   ANIMATIONS
+================================= */
+
+.fade-in {
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
